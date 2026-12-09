@@ -1,0 +1,56 @@
+/* CSS RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  background-color: maroon;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(6, 120px);
+  gap: 2rem;
+}
+
+.doorframe {
+  height: 120px;
+  width: 120px;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  perspective: 900px;
+}
+
+.door {
+  inset: 0;
+  position: absolute;
+  transform-origin: left center;
+  transition: transform 1s ease-in-out;
+  background-color: red;
+  font-size: xx-large;
+  z-index: 1000;
+}
+
+.door.open {
+  transform: rotateY(-100deg);
+}
+
+@media (max-width: 767px) {
+  .calendar {
+    display: grid;
+    grid-template-columns: repeat(2, 120px);
+    gap: 2rem;
+  }
+  main {
+    height: fit-content;
+  }
+}
