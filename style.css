@@ -5,15 +5,20 @@
   box-sizing: border-box;
 }
 
-main {
+body {
   background-color: maroon;
-  height: 100vh;
+}
+
+main {
+  min-height: 100vh;
+  max-height: fit-content;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .calendar {
+  margin: 2rem auto;
   display: grid;
   grid-template-columns: repeat(6, 120px);
   gap: 2rem;
@@ -47,12 +52,17 @@ main {
   transform: rotateY(-100deg);
 }
 
-@media (max-width: 767px) {
+@media (max-width: 900px) {
   .calendar {
-    margin: 2rem auto;
-    display: grid;
+    grid-template-columns: repeat(4, 120px);
+  }
+  main {
+    height: fit-content;
+  }
+}
+@media (max-width: 650px) {
+  .calendar {
     grid-template-columns: repeat(2, 120px);
-    gap: 2rem;
   }
   main {
     height: fit-content;
