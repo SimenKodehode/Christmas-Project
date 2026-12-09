@@ -40,6 +40,7 @@ main {
   font-size: xx-large;
   border: none;
   z-index: 1000;
+  padding: 12px;
 }
 
 .door.open {
