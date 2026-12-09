@@ -35,8 +35,10 @@ main {
   position: absolute;
   transform-origin: left center;
   transition: transform 1s ease-in-out;
-  background-color: red;
+  background-image: url(media/present_top_cropped.png);
+  background-size: contain;
   font-size: xx-large;
+  border: none;
   z-index: 1000;
 }
 
