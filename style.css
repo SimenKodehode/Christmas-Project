@@ -46,6 +46,7 @@ main {
 
 @media (max-width: 767px) {
   .calendar {
+    margin: 1rem auto;
     display: grid;
     grid-template-columns: repeat(2, 120px);
     gap: 2rem;
