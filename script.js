@@ -1,5 +1,30 @@
 // array containing images/gifs/videos
-const images = ["media/door1.jpg", "media/door2.gif"];
+const images = [
+  "media/door1.png",
+  "media/door2.gif",
+  "media/door3.jpg",
+  "media/door4.jpg",
+  "media/door5.jpg",
+  "media/door6.jpg",
+  "media/door7.jpg",
+  "media/door8.jpg",
+  "media/door9.jpg",
+  "media/door10.jpg",
+  "media/door11.jpg",
+  "media/door12.jpg",
+  "media/door13.jpg",
+  "media/door14.jpg",
+  "media/door15.jpg",
+  "media/door16.jpg",
+  "media/door17.jpg",
+  "media/door18.jpg",
+  "media/door19.jpg",
+  "media/door20.jpg",
+  "media/door21.jpg",
+  "media/door22.png",
+  "media/door23.jpg",
+  "media/door24.png",
+];
 
 const calendar = document.getElementById("calendar");
 
